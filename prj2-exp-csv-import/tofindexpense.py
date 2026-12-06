@@ -7,10 +7,14 @@
 
 
 import csv
+from pathlib import Path
 
+base_dir= Path(__file__).parent
+
+expense_file =base_dir / "data/expense.csv"
 categoryTotal={}
 
-with open ("expense.csv", "r") as file:
+with open (expense_file, "r") as file:
     reader = csv.reader(file)
     for row in reader:
         print(row[0],row[1],row[2])
@@ -25,6 +29,6 @@ for item in categoryTotal.items():
     print(item[0], item[1])
 
 
-with open("CatagoryTotal.csv", "w", newline='') as file:
+with open(base_dir / "data/outputSummary.csv", "w", newline='') as file:
     writer = csv.writer(file, dialect="excel")
     writer.writerows(categoryTotal)
