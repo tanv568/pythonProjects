@@ -1,3 +1,11 @@
+# 2. Expense receipt CSV importer
+# Requirement: A small shop imports an expense CSV and receives totals by category, while malformed
+#  rows are reported without stopping the whole import. Build: Read headers, parse amounts, catch row-level 
+#  conversion errors, accumulate totals in a dictionary, and write a clean summary CSV. Tools: csv, pathlib, pytest.
+#   Pseudocode: for row in rows: try: totals[row['category']] += parse_amount(row['amount']); except ValueError: errors.append(row)
+
+
+
 import csv
 
 categoryTotal={}
