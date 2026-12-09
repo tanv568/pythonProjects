@@ -1,0 +1,17 @@
+[
+  {
+    "name": "ABC Pvt Ltd",
+    "phone": "+918741452547",
+    "email": "support@abc.com"
+  },
+  {
+    "name": "XYZ Solutions Pvt Ltd",
+    "phone": "+919825012345",
+    "email": "contact@xyzsolutions.com"
+  },
+  {
+    "name": "TechNova India Pvt Ltd",
+    "phone": "+917926543210",
+    "email": "info@technovaindia.in"
+  }
+]
